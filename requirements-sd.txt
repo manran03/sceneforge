@@ -1,0 +1,8 @@
+# CUDA PyTorch first, then:
+#   pip install -r requirements-sd.txt
+# Get the matching torch wheel from https://pytorch.org (cu124/cu128).
+
+diffusers>=0.31.0
+transformers>=4.45.0
+accelerate>=1.0.0
+safetensors>=0.4.0
