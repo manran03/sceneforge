@@ -50,7 +50,7 @@ If a job fails, its error and scenes are saved in `failed/job_<id>/` and the que
 ## Install
 
 ```powershell
-git clone https://github.com/manran03/sceneforge.git
+git clone https://github.com/manran03/shortTubes.git sceneforge
 cd sceneforge
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
